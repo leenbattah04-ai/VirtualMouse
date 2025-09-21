@@ -1,6 +1,6 @@
 import cv2  # استيراد مكتبة OpenCV للتعامل مع الصور والفيديو
 import numpy as np  # استيراد مكتبة Numpy للتعامل مع العمليات الحسابية والمصفوفات
-import HandTrackingModule as htm  # استيراد الموديول الخاص بتتبع اليد (اللي انت عامل له import)
+import HandTrackingModule as htm  # استيراد الموديول الخاص بتتبع اليد 
 import time  # استيراد مكتبة الوقت لحساب الـ FPS أو أي تأخيرات
 import autopy  # مكتبة للتحكم بالماوس على شاشة الكمبيوتر
 
